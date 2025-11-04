@@ -1,0 +1,48 @@
+
+WEC-Sim Input From Standard wecSimInputFile.m Of Case Directory... 
+WEC-Sim: An open-source code for simulating wave energy converters
+Version: 6.1.2
+
+Initializing the Simulation Class...
+	Case Dir: C:\Users\shusain\Documents\nrel_projects\WEC-Sim_HIL\HEROWEC_standalone_WECSim 
+Elapsed time is 0.696024 seconds.
+
+WEC-Sim Pre-processing ...   
+Elapsed time is 0.070733 seconds.
+
+WEC-Sim Simulation Settings:
+	Start Time                     (sec) = 0
+	End Time                       (sec) = 1200
+	Time Step Size                 (sec) = 0.01
+	Ramp Function Time             (sec) = 150
+	 Number of Time Steps     = 120000 
+
+Wave Environment: 
+	Wave Type                            = Regular Waves (Constant Hydrodynamic Coefficients)
+	Wave Height, height (m)                   = 0.25
+	Wave Period, period (sec)                 = 6
+
+List of Body:
+ Number of Hydro Bodies = 1 
+
+	***** Body Number 1, Name: heroWEC *****
+	Body CG                          (m) = [0,0,0.0208]
+	Body Mass                       (kg) = 360.665 
+	Body Moments of Inertia       (kgm2) = [129.565,139.028,227.079]
+	Body Products of Inertia      (kgm2) = [0,0,0]
+
+List of PTO(s): Number of PTOs = 1 
+
+	***** PTO Name: PTO1 *****
+	PTO Stiffness           (N/m;Nm/rad) = 0
+	PTO Damping           (Ns/m;Nsm/rad) = 0
+
+List of Constraint(s): No Constraint in the system
+
+
+Simulating the WEC device defined in the SimMechanics model C:\Users\shusain\Documents\nrel_projects\WEC-Sim_HIL\HEROWEC_standalone_WECSim\standalone.slx...   
+Elapsed time is 0.092556 seconds.
+Elapsed time is 12.179482 seconds.
+
+Post-processing and saving...   
+Elapsed time is 0.042534 seconds.
